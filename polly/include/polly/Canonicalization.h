@@ -6,6 +6,8 @@
 //
 //===----------------------------------------------------------------------===//
 
+/// hello world
+
 #ifndef POLLY_CANONICALIZATION_H
 #define POLLY_CANONICALIZATION_H
 
